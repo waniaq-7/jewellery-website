@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="stylesheet.css">
+
+<body>
+    <!-- Cart Icon -->
+    <div class="cart-icon" onclick="openCart()">
+        🛒
+    </div>
+
+    <!-- Cart Panel -->
+    <div class="cart" id="cart">
+        <span class="close-btn" onclick="closeCart()">✖</span>
+        <h2>Your Cart</h2>
+        <p>No items added</p>
+    </div>
+    <script>function openCart() {
+            document.getElementById("cart").classList.add("active");
+        }
+
+        function closeCart() {
+            document.getElementById("cart").classList.remove("active");
+        }</script>
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- COLUMN 1 -->
+            <div class="footer-col">
+                <h2 class="logo"> Veloura</h2>
+                <p>Timeless jewellery crafted with elegance and love. Shine with confidence every day.</p>
+            </div>
+
+            <!-- COLUMN 2 -->
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Collections</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 3 -->
+            <div class="footer-col">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">Rings</a></li>
+                    <li><a href="#">Necklaces</a></li>
+                    <li><a href="#">Earrings</a></li>
+                    <li><a href="#">Bracelets</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 4 -->
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p>📍 Karachi, Pakistan</p>
+                <p>📞 +92 300 1234567</p>
+                <p>✉ info@veloura.com</p>
+
+                <div class="social-icons">
+                    <a href="#">⟡</a>
+                    <a href="#">⟡</a>
+                    <a href="#">⟡</a>
+                    <a href="#">⟡</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Veloura Jewellery | All Rights Reserved</p>
+        </div>
+</body>
+
+</html>
